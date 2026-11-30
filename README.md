@@ -16,12 +16,17 @@ Git & GitHub
 
 Features:
 Add, update and delete tasks
+
 PostgreSQL database integration
+
 Docker containerization
+
 Kubernetes deployment with 2 replicas
+
 Persistent storage using PVC
 
 Deployment
+
 Build Docker image:
 docker build -t shraddhawagh/todo-app:v2 .
 
@@ -35,4 +40,5 @@ Check Pods:
 kubectl get pods -n todo-app
 
 Author
+
 waghShraddha
