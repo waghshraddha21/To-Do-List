@@ -1,0 +1,4 @@
+k8s/secret.yaml
+.env
+venv/
+__pycache__/
