@@ -3,10 +3,15 @@ To-Do List Application
 A To-Do List application deployed using Docker and Kubernetes with PostgreSQL as the database.
 
 Technologies Used:
+
 Python Flask
+
 PostgreSQL
+
 Docker
+
 Kubernetes
+
 Git & GitHub
 
 Features:
