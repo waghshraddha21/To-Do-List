@@ -31,5 +31,3 @@ kubectl get pods -n todo-app
 
 Author
 waghShraddha
-
-Note: Database credentials are stored in Kubernetes Secrets and are not included in this repository.
