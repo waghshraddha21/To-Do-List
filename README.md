@@ -2,7 +2,7 @@ To-Do List Application
 
 A To-Do List application deployed using Docker and Kubernetes with PostgreSQL as the database.
 
-1. Technologies Used:
+Technologies Used:
 
 Python Flask
 
@@ -14,7 +14,7 @@ Kubernetes
 
 Git & GitHub
 
-2. Features:
+Features:
 
 Add, update and delete tasks
 
@@ -26,7 +26,7 @@ Kubernetes deployment with 2 replicas
 
 Persistent storage using PVC
 
-Deployment
+Deployment:
 
 Build Docker image: 
 docker build -t shraddhawagh/todo-app:v2 .
